@@ -1,0 +1,214 @@
+/* RESET & FONTS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: #f4f3ee;
+  color: #1a1a1a;
+}
+
+.container {
+  max-width: 1000px; /* Thora narrow layout image ki tarah */
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+.logo {
+  background: #00a18e;
+  color: white;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: #555;
+  margin-left: 25px;
+  font-size: 14px;
+}
+.active-tab {
+  background: #d4e5df;
+  color: #006b5f !important;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* DARK HEADER */
+.notif-header {
+  background: #1a1d1d;
+  color: white;
+  padding: 50px;
+  border-radius: 30px;
+  margin-bottom: 40px;
+}
+
+.notif-header .label {
+  font-size: 10px;
+  font-weight: 800;
+  opacity: 0.6;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+.notif-header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+/* FEED SECTION */
+.feed-container {
+  background: white;
+  padding: 50px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+}
+
+.section-label {
+  font-size: 10px;
+  font-weight: 800;
+  color: #006b5f;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+.feed-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* NOTIFICATION ITEMS */
+.notif-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.notif-item:last-child {
+  border-bottom: none;
+}
+
+.notif-content h4 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.notif-content p {
+  font-size: 13px;
+  color: #888;
+}
+
+/* BUTTONS */
+.status-btn {
+  background: #f9f9f7;
+  border: 1px solid #eee;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+}
+
+.unread .status-btn {
+  background: #fdfdfb;
+  border-color: #ddd;
+}
+.read .status-btn {
+  opacity: 0.6;
+}
+/* --- 1. Keyframes Definition --- */
+
+/* Smoothly aane ke liye */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Page load fade effect */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* --- 2. Applying Animations to Elements --- */
+
+/* Poore page ka load animation */
+body {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Cards aur Sections niche se upar aayenge */
+.feed-card, .filters-card, .white-box, .banner, .request-header-card, .msg-card {
+    animation: fadeInUp 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* Navbar links smoothly side se aayenge */
+.nav-right a, .nav-links a {
+    animation: fadeIn 1s ease-out both;
+}
+
+/* --- 3. Staggered Delay (Aik ke baad aik aane ka effect) --- */
+/* Explore page ke cards ke liye */
+.feed-card:nth-child(1) { animation-delay: 0.1s; }
+.feed-card:nth-child(2) { animation-delay: 0.2s; }
+.feed-card:nth-child(3) { animation-delay: 0.3s; }
+
+/* --- 4. Interactive Hover Animations --- */
+
+/* Buttons thora upar uthenge */
+button, .btn-open, .btn-details, .btn-primary {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 161, 142, 0.2); /* HelpHub AI Green shadow */
+}
+
+/* Input focus effect */
+input:focus, select:focus, textarea:focus {
+    transform: scale(1.01);
+    border-color: #00a18e !important;
+    transition: 0.3s ease;
+    outline: none;
+}
+
+/* --- 5. Active Tab Animation --- */
+/* Active link ko thora sa "pop" dene ke liye */
+.active-tab {
+    animation: fadeIn 0.4s ease-in;
+    transform: scale(1.05);
+}

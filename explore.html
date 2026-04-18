@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Feed - HelpHub AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="explore.css">
+</head>
+<body class="bg-gradient">
+
+<header class="navbar container">
+    <div class="logo-box">
+        <div class="logo">H</div>
+        <span>HelpHub AI</span>
+    </div>
+    <nav class="nav-links">
+        <a href="home.html">Dashboard</a>
+        <a href="explore.html" class="active-nav">Explore</a>
+        <a href="./leaderboard.css">Leaderboard</a>
+        <a href="./notification.html">Notifications</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="explore-banner">
+        <p class="label-white">EXPLORE / FEED</p>
+        <h1>Browse help requests with filterable community context.</h1>
+        <p class="sub-desc">Filter by category, urgency, skills, and location to surface the best matches.</p>
+    </section>
+
+    <div class="explore-content">
+        <aside class="filters-card">
+            <p class="label-green">FILTERS</p>
+            <h2 class="filter-title">Refine the feed</h2>
+            
+            <div class="filter-group">
+                <label>Category</label>
+                <select><option>All categories</option></select>
+            </div>
+
+            <div class="filter-group">
+                <label>Urgency</label>
+                <select><option>All urgency levels</option></select>
+            </div>
+
+            <div class="filter-group">
+                <label>Skills</label>
+                <input type="text" placeholder="React, Figma, Git/GitHub">
+            </div>
+
+            <div class="filter-group">
+                <label>Location</label>
+                <input type="text" placeholder="Karachi, Lahore, Remote">
+            </div>
+        </aside>
+
+        <div class="feed-column">
+            <div class="feed-card">
+                <div class="card-tags">
+                    <span class="tag tag-web">Web Development</span>
+                    <span class="tag tag-high">High</span>
+                    <span class="tag tag-solved">Solved</span>
+                </div>
+                <h3>Need help</h3>
+                <p class="card-text">help needed</p>
+                <div class="card-footer">
+                    <div class="user-meta">
+                        <strong>Ayesha Khan</strong>
+                        <p>Karachi • 1 helper interested</p>
+                    </div>
+                    <button class="btn-details">Open details</button>
+                </div>
+            </div>
+
+            <div class="feed-card">
+                <div class="card-tags">
+                    <span class="tag tag-web">Web Development</span>
+                    <span class="tag tag-high">High</span>
+                    <span class="tag tag-solved">Solved</span>
+                </div>
+                <h3>Need help making my portfolio responsive before demo day</h3>
+                <p class="card-text">My HTML/CSS portfolio breaks on tablets and I need layout guidance before tomorrow evening.</p>
+                <div class="inner-tags">
+                    <span>HTML/CSS</span> <span>Responsive</span> <span>Portfolio</span>
+                </div>
+                <div class="card-footer">
+                    <div class="user-meta">
+                        <strong>Sara Noor</strong>
+                        <p>Karachi • 1 helper interested</p>
+                    </div>
+                    <button class="btn-details">Open details</button>
+                </div>
+            </div>
+
+            <div class="feed-card">
+                <div class="card-tags">
+                    <span class="tag tag-design">Design</span>
+                    <span class="tag tag-med">Medium</span>
+                    <span class="tag tag-open">Open</span>
+                </div>
+                <h3>Looking for Figma feedback on a volunteer event poster</h3>
+                <p class="card-text">I have a draft poster for a campus community event and want sharper hierarchy, spacing, and CTA copy.</p>
+                <div class="inner-tags">
+                    <span>Figma</span> <span>Poster</span> <span>Design Review</span>
+                </div>
+                <div class="card-footer">
+                    <div class="user-meta">
+                        <strong>Ayesha Khan</strong>
+                        <p>Lahore • 1 helper interested</p>
+                    </div>
+                    <button class="btn-details">Open details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>

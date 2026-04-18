@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+body {
+  background: linear-gradient(90deg, #e7ded2, #efe4d9);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 42px;
+  height: 42px;
+  background: #2aa592;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.logo-box span {
+  font-weight: 600;
+  color: #2f2f2f;
+}
+
+nav a {
+  margin-left: 40px;
+  color: #6b6b6b;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+/* MAIN */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 30px 80px;
+}
+
+/* CARDS COMMON */
+.card {
+  border-radius: 28px;
+}
+
+/* LEFT CARD */
+.left {
+  width: 480px;
+  height: 480px;
+  padding: 25px;
+  color: white;
+
+  background: radial-gradient(circle at top left, #1d5b4f, #0b2e29);
+}
+
+.left h1 {
+  font-size: 42px;
+  margin: 15px 0;
+  line-height: 1;
+  width: 100%;
+  font-weight: 700;
+}
+
+.text {
+  font-size: 15px;
+  color: #cfe0dc;
+  margin-bottom: 20px;
+}
+
+.left ul {
+  font-size: 14px;
+  line-height: 1.9;
+  padding-left: 18px;
+}
+
+/* RIGHT CARD */
+.right {
+  width: 440px;
+  padding: 35px;
+  background: #f3ece4;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.right h2 {
+  font-size: 26px;
+  margin: 10px 0 20px;
+  color: #2c2c2c;
+}
+
+/* TEXT SMALL */
+.small {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #a7c7c0;
+}
+
+.role-con {
+  margin: 0%;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  color: #a7c7c0;
+}
+
+.small.green {
+  color: #2aa592;
+}
+
+label {
+  font-size: 13px;
+  margin-top: 14px;
+  display: block;
+  color: #555;
+}
+
+select,
+input {
+  width: 100%;
+  padding: 11px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  margin-top: 6px;
+  background: #fff;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+
+  background: linear-gradient(90deg, #1fa08f, #46c6ad);
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+body {
+  animation: fadeInPage 0.8s ease-in-out;
+}
+
+@keyframes fadeInPage {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.feed-card,
+.filters,
+.white-box,
+.banner {
+  animation: slideUp 0.6s ease-out both;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.feed-card:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.feed-card:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.feed-card:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+button,
+.btn-open,
+.nav-right a {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 161, 142, 0.2);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+input:focus,
+select:focus {
+  border-color: #00a18e !important;
+  box-shadow: 0 0 0 4px rgba(0, 161, 142, 0.1);
+  transition: 0.3s;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - HelpHub AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="leaderboard.css">
+</head>
+<body>
+
+<header class="navbar container">
+    <div class="logo-box">
+        <div class="logo">H</div>
+        <span>HelpHub AI</span>
+    </div>
+    <nav class="nav-right">
+        <a href="index.html">Dashboard</a>
+        <a href="./explore.html">Explore</a>
+        <a href="./leadorboard.html" class="active-tab">Leaderboard</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="leaderboard-header">
+        <p class="label">LEADERBOARD</p>
+        <h1>Recognize the people who keep the community moving.</h1>
+        <p class="sub-text">Trust score, contribution count, and badges create visible momentum for reliable helpers.</p>
+    </section>
+
+    <div class="leaderboard-grid">
+        <div class="rank-card">
+            <p class="section-label">TOP HELPERS</p>
+            <h2>Rankings</h2>
+            
+            <div class="rank-list">
+                <div class="user-rank-item">
+                    <div class="avatar dark-av">HA</div>
+                    <div class="user-meta">
+                        <strong>#2 Hassan Ali</strong>
+                        <p>JavaScript, React, Git/GitHub</p>
+                    </div>
+                    <div class="user-stats">
+                        <strong>88%</strong>
+                        <span>24 contributions</span>
+                    </div>
+                </div>
+
+                <div class="user-rank-item">
+                    <div class="avatar orange-av">SN</div>
+                    <div class="user-meta">
+                        <strong>#3 Sara Noor</strong>
+                        <p>Python, Data Analysis</p>
+                    </div>
+                    <div class="user-stats">
+                        <strong>74%</strong>
+                        <span>11 contributions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <p class="section-label">BADGE SYSTEM</p>
+            <h2>Trust and achievement</h2>
+            
+            <div class="progress-list">
+                <div class="progress-item">
+                    <h4>Hassan Ali</h4>
+                    <p class="badge-text">Code Rescuer • Bug Hunter</p>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" style="width: 88%;"></div>
+                    </div>
+                </div>
+
+                <div class="progress-item">
+                    <h4>Sara Noor</h4>
+                    <p class="badge-text">Community Voice</p>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar orange-bar" style="width: 74%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>
